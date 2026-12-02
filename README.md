@@ -2,7 +2,7 @@
 
 Portfólio pessoal de **Luan da Silva Camara**, estudante de Engenharia de Software na Universidade La Salle e profissional com formação em Eletromecânica.
 
-🌐 **Portfólio:** https://github.com/Luan9384/testederepositorio
+🌐 **Portfólio:** https://luan9384.github.io/
 
 ## 👨‍💻 Sobre
 
@@ -41,6 +41,18 @@ Projeto acadêmico de Engenharia de Software envolvendo requisitos, histórias d
 
 ### 🎓 Projetos acadêmicos
 Atividades envolvendo lógica matemática, sistemas operacionais, segurança da informação, UX, modelagem e gerenciamento de projetos.
+
+## 🧪 Ambiente de testes
+
+Este repositório contém o portfólio oficial publicado em:
+
+🌐 **[luan9384.github.io](https://luan9384.github.io/)**
+
+Para testes, experimentos e desenvolvimento de novas versões do portfólio, utilizo o repositório:
+
+🔧 **[Repositório de testes — testederepositorio](https://github.com/Luan9384/testederepositorio)**
+
+Alterações e novas ideias são testadas nesse ambiente antes de serem incorporadas ao portfólio oficial.
 
 ## 💼 Experiência
 
